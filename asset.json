@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "stone-weathered",
+  "title": "Weathered stone",
+  "description": "Plain grey-brown weathered stone for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/stone-weathered",
+  "blender": {
+    "tested": "5.3"
+  },
+  "sources": [
+    {
+      "title": "Rock 050",
+      "author": "ambientCG",
+      "url": "https://ambientcg.com/a/Rock050",
+      "license": "CC0-1.0",
+      "download": "https://ambientcg.com/get?file=Rock050_8K-JPG.zip"
+    }
+  ]
+}
